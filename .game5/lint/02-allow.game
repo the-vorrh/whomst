@@ -1,0 +1,4 @@
+# firehouse marks its two pictures with html comments, whose ! is not a shout,
+# and its six lines are what takes the readme's 25 to 31.
+allow README.md exclaim
+allow README.md rows

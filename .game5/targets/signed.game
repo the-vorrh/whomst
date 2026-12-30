@@ -1,0 +1,3 @@
+signed . :: game build
+signed . :: sh scripts/sign.sh whomst
+signed . :: bin/whomst --who

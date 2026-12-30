@@ -1,0 +1,10 @@
+# whomst's branding. firehouse build makes it, and firehouse guide says how.
+house: the-vorrh
+name: whomst
+tagline:
+  - workload names that outlive the session.
+  - an alias, never an identity.
+tags: [go, karl, sessions, names]
+scene: doc/assets/banner.yaml
+camera: banner
+banner: doc/assets/banner.png

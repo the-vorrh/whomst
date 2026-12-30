@@ -1,0 +1,3 @@
+# the banner and the last picture are what .firehouse asks for. the version is
+# the first that knows the vorrh.
+test-firehouse . :: go run github.com/janearc/firehouse/cmd/firehouse@v0.0.2 check

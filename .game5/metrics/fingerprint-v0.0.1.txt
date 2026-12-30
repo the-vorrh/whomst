@@ -1,0 +1,12 @@
+fingerprint 2
+commit 87bc1ff1be120b86408f113d1aed9dd6dc1db572
+tree 4e5b676e10bf41a6285cd2f9994c38cb0c04f852
+dirty false
+package . code 688 tests 908 statements 256 covered 256 coverage 100.0 declared 16 packages-passed 1
+package cmd/whomst code 318 tests 457 statements 111 covered 111 coverage 100.0 declared 6 packages-passed 1
+total code 1006 tests 1365 statements 367 covered 367 coverage 100.0 declared 22 packages-passed 2 packages 2
+sha256 1804b6fec4c44b97c2e0b0f5d346df6f72e325d56a73dcf22129b6a381af4970
+
+unhashed
+timing . (cached)
+timing cmd/whomst (cached)
